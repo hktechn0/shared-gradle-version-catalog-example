@@ -1,0 +1,57 @@
+[versions]
+springBoot = "3.5.5"
+kotlin = "1.9.25"
+flyway = "11.7.2"
+jooq = "3.19.25"
+
+awsSdkKotlin = "1.3.112"
+detekt = "1.23.8"
+kotest = "5.9.1"
+kotestSpring = "1.3.0"
+kotestTestcontainers = "2.0.2"
+kotestWiremock = "3.1.0"
+kotlinLogging = "7.0.6"
+kotlinWiremock = "2.1.1"
+kover = "0.9.1"
+logbackEncoder = "8.1"
+mockk = "1.14.2"
+openApiGenerator = "7.15.0"
+protobufPlugin = "0.9.5"
+springDoc = "2.8.12"
+springDocPlugin = "1.9.0"
+springGrpc = "0.10.0"
+springmockk = "4.0.2"
+
+[libraries]
+# BOMs
+aws-sdk-kotlin-bom = { module = "aws.sdk.kotlin:bom", version.ref = "awsSdkKotlin" }
+jooq-bom = { module = "org.jooq:jooq-bom", version.ref = "jooq" }
+kotest-bom = { module = "io.kotest:kotest-bom", version.ref = "kotest" }
+spring-boot-dependencies = { module = "org.springframework.boot:spring-boot-dependencies", version.ref = "springBoot" }
+spring-grpc-dependencies = { module = "org.springframework.grpc:spring-grpc-dependencies", version.ref = "springGrpc" }
+springdoc-openapi-bom = { module = "org.springdoc:springdoc-openapi-bom", version.ref = "springDoc" }
+
+# Library dependencies
+detekt-formatting = { module = "io.gitlab.arturbosch.detekt:detekt-formatting", version.ref = "detekt" }
+kotest-kotestExtensionsSpring = { module = "io.kotest.extensions:kotest-extensions-spring", version.ref = "kotestSpring" }
+kotest-kotestExtensionsTestcontainers = { module = "io.kotest.extensions:kotest-extensions-testcontainers", version.ref = "kotestTestcontainers" }
+kotest-kotestExtensionsWiremock = { module = "io.kotest.extensions:kotest-extensions-wiremock", version.ref = "kotestWiremock" }
+kotlinLoggingJvm = { module = "io.github.oshai:kotlin-logging-jvm", version.ref = "kotlinLogging" }
+kotlinWiremock = { module = "com.marcinziolo:kotlin-wiremock", version.ref = "kotlinWiremock" }
+logstashLogbackEncoder = { module = "net.logstash.logback:logstash-logback-encoder", version.ref = "logbackEncoder" }
+mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
+springmockk = { module = "com.ninja-squad:springmockk", version.ref = "springmockk" }
+
+[bundles]
+
+[plugins]
+detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }
+flyway = { id = "org.flywaydb.flyway", version.ref = "flyway" }
+jooq-codegen = { id = "org.jooq.jooq-codegen-gradle", version.ref = "jooq" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-spring = { id = "org.jetbrains.kotlin.plugin.spring", version.ref = "kotlin" }
+kover = { id = "org.jetbrains.kotlinx.kover", version.ref = "kover" }
+openapi-generator = { id = "org.openapi.generator", version.ref = "openApiGenerator" }
+protobuf = { id = "com.google.protobuf", version.ref = "protobufPlugin" }
+spring-boot = { id = "org.springframework.boot", version.ref = "springBoot" }
+springdoc = { id = "org.springdoc.openapi-gradle-plugin", version.ref = "springDocPlugin" }
